@@ -1,6 +1,6 @@
 ---
 name: sigmaos-solaar-maintenance
-description: Maintain SigmaOS-solaar (sigmaos): Logitech device manager — solaar wrapper: status/list/battery/pair.
+description: "Maintain SigmaOS-solaar (sigmaos): Logitech device manager — solaar wrapper: status/list/battery/pair."
 ---
 
 # SigmaOS-solaar Maintenance & Parity Skill
