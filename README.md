@@ -2,7 +2,7 @@
 
 - **Description:** Logitech device manager — solaar wrapper: status/list/battery/pair.
 - **Kind:** system_tool
-- **Language:** Shell · **Maturity:** Stable
+- **Language:** shell · **Maturity:** Stable
 - **Implementation:** shell tool(s): `sigmaos-solaar`
 - **Tests:** `tests/` present
 - **Provides:** `peripheral_management`
