@@ -1,0 +1,1 @@
+**SigmaOS-solaar** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-solaar) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-solaar/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
