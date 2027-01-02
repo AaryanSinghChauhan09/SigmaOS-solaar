@@ -1,6 +1,7 @@
 ## SigmaOS-solaar
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-solaar — Development Plan
 - [solaar_Wiki](solaar_Wiki.md) — SigmaOS-solaar Component Wiki
 
 ## Fleet
